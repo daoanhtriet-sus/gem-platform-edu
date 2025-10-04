@@ -1,0 +1,24 @@
+### B. `.gitignore` (Bỏ qua các file nhạy cảm và tạm thời)
+
+Đây là một mẫu `.gitignore` cơ bản cho một dự án Python và Web:
+
+```gitignore
+# Hệ điều hành và IDE
+.DS_Store
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Database
+*.sqlite3
+
+# Thư mục Tải lên của người dùng (nếu có)
+media/
+
+# Node/Frontend (nếu dùng)
+frontend/node_modules
+frontend/dist
